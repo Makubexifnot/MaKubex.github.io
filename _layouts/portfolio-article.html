@@ -1,0 +1,43 @@
+---
+layout: portfolio
+---
+{% assign language = page.language | default: 'pt' %}
+{% assign t = site.data.portfolio_i18n[language] %}
+{% if page.url contains '/metodologias/' %}
+  {% assign collection_url = t.routes.methodologies %}
+  {% assign collection_title = t.nav_methodologies %}
+{% else %}
+  {% assign collection_url = t.routes.experiences %}
+  {% assign collection_title = t.nav_experiences %}
+{% endif %}
+<div class="wrap reading-page" id="article-top">
+  <header class="reading-header">
+    <nav class="reading-breadcrumb" aria-label="{{ t.nav_breadcrumb | escape }}">
+      <a href="{{ t.routes.home | relative_url }}">{{ t.nav_portfolio }}</a><span aria-hidden="true">/</span>
+      <a href="{{ collection_url | relative_url }}">{{ collection_title }}</a>
+    </nav>
+    <p class="section-kicker">{{ collection_title }}</p>
+    <h1 class="reading-title">{{ page.title }}</h1>
+    {% if page.excerpt %}<p class="reading-excerpt">{{ page.excerpt | strip_html }}</p>{% endif %}
+    <div class="reading-meta">
+      <span>{{ t.reading_author }} <a href="{{ t.routes.about | relative_url }}">Dêivene T.</a></span>
+      {% if page.date %}<time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: '%d/%m/%Y' }}</time>{% endif %}
+      <span>{{ t.article_language }}</span>
+    </div>
+  </header>
+  <div class="reading-layout">
+    <article class="reading-article" lang="pt-BR" data-table-label="{{ t.reading_table | escape }}">
+      {{ content }}
+    </article>
+    <aside class="reading-toc" data-reading-toc hidden>
+      <details open>
+        <summary>{{ t.reading_toc }}</summary>
+        <nav aria-label="{{ t.reading_toc | escape }}"><ol data-reading-toc-list></ol></nav>
+      </details>
+    </aside>
+  </div>
+  <nav class="reading-end" aria-label="{{ t.reading_catalog | escape }}">
+    <a class="button button-secondary" href="{{ collection_url | relative_url }}"><span aria-hidden="true">←&nbsp;</span>{{ t.reading_back }} · {{ collection_title }}</a>
+    <a href="#article-top">{{ t.reading_back_top }}<span aria-hidden="true"> ↑</span></a>
+  </nav>
+</div>

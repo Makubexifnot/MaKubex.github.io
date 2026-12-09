@@ -1,0 +1,271 @@
+{
+  "stories": [
+    {
+      "url": "/experiencias/cpts/",
+      "code": "CPTS",
+      "date": "2026-10-27",
+      "title": {
+        "en": "CPTS — Methodology and technical reporting",
+        "pt": "CPTS — Metodologia e documentação técnica",
+        "es": "CPTS — Metodología y documentación técnica"
+      },
+      "excerpt": {
+        "en": "How the exam shaped my approach to organizing observations, evidence, and the final report.",
+        "pt": "Como o exame influenciou minha forma de organizar observações, evidências e o relatório final.",
+        "es": "Cómo el examen influyó en mi forma de organizar las observaciones, las evidencias y el informe final."
+      }
+    },
+    {
+      "url": "/experiencias/capen/",
+      "code": "CAPen",
+      "date": "2026-10-27",
+      "title": {
+        "en": "CAPen — Preparation and time management",
+        "pt": "CAPen — Preparação e gestão do tempo",
+        "es": "CAPen — Preparación y gestión del tiempo"
+      },
+      "excerpt": {
+        "en": "An AppSec assessment that challenged my independence and my ability to manage four hours of exam time.",
+        "pt": "Uma avaliação de AppSec que desafiou minha autonomia e minha capacidade de administrar quatro horas de exame.",
+        "es": "Una evaluación de AppSec que puso a prueba mi autonomía y mi capacidad para gestionar cuatro horas de examen."
+      }
+    },
+    {
+      "url": "/experiencias/ecppt/",
+      "code": "eCPPT",
+      "date": "2026-10-27",
+      "title": {
+        "en": "eCPPT — Connecting findings",
+        "pt": "eCPPT — Conectando as descobertas",
+        "es": "eCPPT — Relacionar los hallazgos"
+      },
+      "excerpt": {
+        "en": "How I prepared with the exam objectives and INE labs, and learned to connect findings.",
+        "pt": "Como organizei a preparação com os objetivos do exame e os laboratórios da INE, aprendendo a conectar as descobertas.",
+        "es": "Cómo organicé mi preparación con los objetivos del examen y los laboratorios de INE, y aprendí a relacionar los hallazgos."
+      }
+    },
+    {
+      "url": "/experiencias/ejpt/",
+      "code": "eJPT",
+      "date": "2026-10-27",
+      "title": {
+        "en": "eJPT — Building a foundation",
+        "pt": "eJPT — Construindo uma base",
+        "es": "eJPT — Construir una base"
+      },
+      "excerpt": {
+        "en": "My perspective on an early practical certification, with lessons on preparation, context, and understanding the environment.",
+        "pt": "Minha visão sobre uma certificação prática inicial, com aprendizados sobre preparação, contexto e compreensão do ambiente.",
+        "es": "Mi visión de una certificación práctica inicial, con aprendizajes sobre preparación, contexto y comprensión del entorno."
+      }
+    },
+    {
+      "url": "/experiencias/cnsp/",
+      "code": "CNSP",
+      "date": "2026-10-27",
+      "title": {
+        "en": "CNSP — Network security fundamentals",
+        "pt": "CNSP — Fundamentos de segurança de redes",
+        "es": "CNSP — Fundamentos de seguridad de redes"
+      },
+      "excerpt": {
+        "en": "Understanding protocols, architecture, and authentication while interpreting technical scenarios under time pressure.",
+        "pt": "A compreensão de protocolos, arquitetura e autenticação ao interpretar cenários técnicos sob pressão de tempo.",
+        "es": "Comprender los protocolos, la arquitectura y la autenticación al interpretar escenarios técnicos con tiempo limitado."
+      }
+    },
+    {
+      "url": "/experiencias/capv2/",
+      "code": "CAPv2",
+      "date": "2026-10-27",
+      "title": {
+        "en": "CAPv2 — AppSec fundamentals",
+        "pt": "CAPv2 — Fundamentos de AppSec",
+        "es": "CAPv2 — Fundamentos de AppSec"
+      },
+      "excerpt": {
+        "en": "My experience interpreting application security scenarios and technical evidence in a conceptual assessment.",
+        "pt": "Minha experiência interpretando cenários de segurança de aplicações e evidências técnicas em uma avaliação conceitual.",
+        "es": "Mi experiencia interpretando escenarios de seguridad de aplicaciones y evidencias técnicas en una evaluación conceptual."
+      }
+    },
+    {
+      "url": "/experiencias/c3sa/",
+      "code": "C3SA",
+      "date": "2026-10-27",
+      "title": {
+        "en": "C3SA — A first step in cybersecurity",
+        "pt": "C3SA — Primeiros passos em cibersegurança",
+        "es": "C3SA — Primeros pasos en ciberseguridad"
+      },
+      "excerpt": {
+        "en": "Why I found a structured course and a broad view of security useful for building a foundation.",
+        "pt": "Por que considero úteis um curso estruturado e uma visão ampla da segurança para construir uma base.",
+        "es": "Por qué considero útiles un curso estructurado y una visión amplia de la seguridad para construir una base."
+      }
+    }
+  ],
+  "methods": [
+    {
+      "url": "/metodologias/geral/",
+      "token": "GEN",
+      "title": {
+        "en": "General methodology",
+        "pt": "Metodologia geral",
+        "es": "Metodología general"
+      },
+      "description": {
+        "en": "A framework for organizing scope, observations, evidence, and assessment decisions. The starting point for the specialized guides.",
+        "pt": "Um roteiro para organizar escopo, observações, evidências e decisões durante uma avaliação. O ponto de partida para as trilhas especializadas.",
+        "es": "Un esquema para organizar el alcance, las observaciones, las evidencias y las decisiones de una evaluación. El punto de partida para las guías especializadas."
+      },
+      "topics": {
+        "en": [
+          "Scope",
+          "Evidence",
+          "Documentation"
+        ],
+        "pt": [
+          "Escopo",
+          "Evidências",
+          "Documentação"
+        ],
+        "es": [
+          "Alcance",
+          "Evidencias",
+          "Documentación"
+        ]
+      },
+      "featured": true
+    },
+    {
+      "url": "/metodologias/windows/",
+      "token": "WIN",
+      "title": {
+        "en": "Windows",
+        "pt": "Windows",
+        "es": "Windows"
+      },
+      "description": {
+        "en": "Understanding host roles, services, identities, and permissions in Windows environments. Connecting configuration observations with their security implications.",
+        "pt": "Compreensão das funções dos hosts, serviços, identidades e permissões em ambientes Windows. Relação entre as configurações observadas e suas implicações de segurança.",
+        "es": "Comprender las funciones de los equipos, los servicios, las identidades y los permisos en entornos Windows. Relacionar las configuraciones observadas con sus implicaciones de seguridad."
+      },
+      "topics": {
+        "en": [
+          "Services",
+          "Identities",
+          "Permissions"
+        ],
+        "pt": [
+          "Serviços",
+          "Identidades",
+          "Permissões"
+        ],
+        "es": [
+          "Servicios",
+          "Identidades",
+          "Permisos"
+        ]
+      },
+      "featured": false
+    },
+    {
+      "url": "/metodologias/linux/",
+      "token": "LIN",
+      "title": {
+        "en": "Linux",
+        "pt": "Linux",
+        "es": "Linux"
+      },
+      "description": {
+        "en": "Organizing observations about services, accounts, permissions, and application dependencies in Linux environments.",
+        "pt": "Organização das observações sobre serviços, contas, permissões e dependências de aplicações em ambientes Linux.",
+        "es": "Organizar las observaciones sobre servicios, cuentas, permisos y dependencias de aplicaciones en entornos Linux."
+      },
+      "topics": {
+        "en": [
+          "Services",
+          "Permissions",
+          "Dependencies"
+        ],
+        "pt": [
+          "Serviços",
+          "Permissões",
+          "Dependências"
+        ],
+        "es": [
+          "Servicios",
+          "Permisos",
+          "Dependencias"
+        ]
+      },
+      "featured": false
+    },
+    {
+      "url": "/metodologias/active-directory/",
+      "token": "AD",
+      "title": {
+        "en": "Active Directory",
+        "pt": "Active Directory",
+        "es": "Active Directory"
+      },
+      "description": {
+        "en": "Understanding domains, identities, groups, and trust relationships. Interpreting permissions and policies in the context of the environment.",
+        "pt": "Compreensão de domínios, identidades, grupos e relações de confiança. Interpretação de permissões e políticas no contexto do ambiente.",
+        "es": "Comprender los dominios, las identidades, los grupos y las relaciones de confianza. Interpretar los permisos y las políticas en el contexto del entorno."
+      },
+      "topics": {
+        "en": [
+          "Identities",
+          "Trust relationships",
+          "Policies"
+        ],
+        "pt": [
+          "Identidades",
+          "Relações de confiança",
+          "Políticas"
+        ],
+        "es": [
+          "Identidades",
+          "Relaciones de confianza",
+          "Políticas"
+        ]
+      },
+      "featured": false
+    },
+    {
+      "url": "/metodologias/web/",
+      "token": "WEB",
+      "title": {
+        "en": "Web & APIs",
+        "pt": "Web & APIs",
+        "es": "Web y API"
+      },
+      "description": {
+        "en": "Organizing an application assessment around functionality, authentication, access controls, and business logic.",
+        "pt": "Organização de uma avaliação de aplicações a partir de funcionalidades, autenticação, controles de acesso e lógica de negócio.",
+        "es": "Organizar una evaluación de aplicaciones a partir de sus funcionalidades, la autenticación, los controles de acceso y la lógica de negocio."
+      },
+      "topics": {
+        "en": [
+          "Applications & APIs",
+          "Access controls",
+          "Business logic"
+        ],
+        "pt": [
+          "Aplicações & APIs",
+          "Controle de acesso",
+          "Lógica de negócio"
+        ],
+        "es": [
+          "Aplicaciones y API",
+          "Controles de acceso",
+          "Lógica de negocio"
+        ]
+      },
+      "featured": false
+    }
+  ]
+}

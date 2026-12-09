@@ -8,6 +8,7 @@
     <meta name="color-scheme" content="dark light">
     <meta name="theme-color" content="#10141d">
     {% seo %}
+    <link rel="icon" type="image/webp" href="{{ '/assets/images/profile-soul-society.webp' | relative_url }}">
     {% if page.translations.en %}<link rel="alternate" hreflang="en" href="{{ page.translations.en | absolute_url }}">{% endif %}
     {% if page.translations.pt %}<link rel="alternate" hreflang="pt-BR" href="{{ page.translations.pt | absolute_url }}">{% endif %}
     {% if page.translations.es %}<link rel="alternate" hreflang="es" href="{{ page.translations.es | absolute_url }}">{% endif %}
@@ -20,8 +21,8 @@
         document.documentElement.setAttribute('data-theme', preference === 'light' ? 'light' : 'dark');
       }());
     </script>
-    <link rel="stylesheet" href="{{ '/assets/css/portfolio.css' | relative_url }}">
-    <script src="{{ '/assets/js/portfolio.js' | relative_url }}" defer></script>
+    <link rel="stylesheet" href="{{ '/assets/css/portfolio.css' | relative_url }}?v=20261209-visual">
+    <script src="{{ '/assets/js/portfolio.js' | relative_url }}?v=20261209-visual" defer></script>
   </head>
   <body class="portfolio-body">
     <a class="skip-link" href="#conteudo">{{ t.skip_link }}</a>

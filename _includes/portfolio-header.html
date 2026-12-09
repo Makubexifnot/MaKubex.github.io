@@ -1,14 +1,21 @@
+{% assign active_nav = page.nav_key %}
+{% unless active_nav %}
+  {% if page.url contains '/metodologias/' %}{% assign active_nav = 'methodologies' %}{% else %}{% assign active_nav = 'experiences' %}{% endif %}
+{% endunless %}
+{% assign switch_route_key = active_nav %}
+{% if switch_route_key == 'portfolio' %}{% assign switch_route_key = 'home' %}{% endif %}
 <header class="portfolio-header">
   <div class="wrap header-inner">
     <a class="brand" href="{{ t.routes.home | relative_url }}" aria-label="Dêivene T. — {{ t.nav_portfolio | escape }}">
-      <span class="brand-mark" aria-hidden="true">m<span>.</span></span>
+      <span class="brand-mark" aria-hidden="true"><img class="profile-image" src="{{ '/assets/images/profile-soul-society.webp' | relative_url }}" width="43" height="43" alt="" decoding="async"></span>
       <span class="brand-copy"><span class="brand-name">Dêivene T.</span><span class="brand-alias">MAKUBEX</span></span>
     </a>
     <nav id="portfolio-navigation" class="portfolio-nav" aria-label="{{ t.nav_label | default: t.nav_portfolio | escape }}">
-      <a class="nav-link{% if page.nav_key == 'portfolio' %} is-active{% endif %}" href="{{ t.routes.home | relative_url }}"{% if page.nav_key == 'portfolio' %} aria-current="page"{% endif %}>{{ t.nav_portfolio }}</a>
-      <a class="nav-link{% if page.nav_key == 'certifications' %} is-active{% endif %}" href="{{ t.routes.certifications | relative_url }}"{% if page.nav_key == 'certifications' %} aria-current="page"{% endif %}>{{ t.nav_certifications }}</a>
-      <a class="nav-link{% if page.nav_key == 'experiences' %} is-active{% endif %}" href="{{ '/experiencias/' | relative_url }}" aria-label="{{ t.nav_experiences_aria | escape }}"{% if page.nav_key == 'experiences' %} aria-current="page"{% endif %}>{{ t.nav_experiences }}<span class="nav-language-note" aria-hidden="true">PT</span></a>
-      <a class="nav-link{% if page.nav_key == 'methodologies' %} is-active{% endif %}" href="{{ '/metodologias/' | relative_url }}" aria-label="{{ t.nav_methodologies_aria | escape }}"{% if page.nav_key == 'methodologies' %} aria-current="page"{% endif %}>{{ t.nav_methodologies }}<span class="nav-language-note" aria-hidden="true">PT</span></a>
+      <a class="nav-link{% if active_nav == 'portfolio' %} is-active{% endif %}" href="{{ t.routes.home | relative_url }}"{% if active_nav == 'portfolio' %} aria-current="page"{% endif %}>{{ t.nav_portfolio }}</a>
+      <a class="nav-link{% if active_nav == 'certifications' %} is-active{% endif %}" href="{{ t.routes.certifications | relative_url }}"{% if active_nav == 'certifications' %} aria-current="page"{% endif %}>{{ t.nav_certifications }}</a>
+      <a class="nav-link{% if active_nav == 'experiences' %} is-active{% endif %}" href="{{ t.routes.experiences | relative_url }}" aria-label="{{ t.nav_experiences_aria | escape }}"{% if active_nav == 'experiences' %} aria-current="page"{% endif %}>{{ t.nav_experiences }}</a>
+      <a class="nav-link{% if active_nav == 'methodologies' %} is-active{% endif %}" href="{{ t.routes.methodologies | relative_url }}" aria-label="{{ t.nav_methodologies_aria | escape }}"{% if active_nav == 'methodologies' %} aria-current="page"{% endif %}>{{ t.nav_methodologies }}</a>
+      <a class="nav-link{% if active_nav == 'about' %} is-active{% endif %}" href="{{ t.routes.about | relative_url }}"{% if active_nav == 'about' %} aria-current="page"{% endif %}>{{ t.nav_about }}</a>
     </nav>
     <div class="header-controls">
       <a class="header-github" href="https://github.com/Makubexifnot" rel="me">{{ t.nav_github }}</a>
@@ -16,7 +23,8 @@
         {% assign language_codes = 'en,pt,es' | split: ',' %}
         {% for code in language_codes %}
           {% case code %}{% when 'en' %}{% assign native_name = 'English' %}{% assign language_tag = 'en' %}{% when 'pt' %}{% assign native_name = 'Português' %}{% assign language_tag = 'pt-BR' %}{% when 'es' %}{% assign native_name = 'Español' %}{% assign language_tag = 'es' %}{% endcase %}
-          <a class="language-link{% if language == code %} is-active{% endif %}" href="{{ page.translations[code] | relative_url }}" hreflang="{{ language_tag }}" lang="{{ language_tag }}" aria-label="{{ native_name }}"{% if language == code %} aria-current="page"{% endif %}>{{ code | upcase }}</a>
+          {% assign switch_target = page.translations[code] | default: site.data.portfolio_i18n[code].routes[switch_route_key] | default: site.data.portfolio_i18n[code].routes.home %}
+          <a class="language-link{% if language == code %} is-active{% endif %}" href="{{ switch_target | relative_url }}" hreflang="{{ language_tag }}" lang="{{ language_tag }}" aria-label="{{ native_name }}"{% if language == code %} aria-current="page"{% endif %}>{{ code | upcase }}</a>
         {% endfor %}
       </nav>
       <button id="portfolio-theme-toggle" class="theme-switch" type="button" data-label-light="{{ t.theme_light | escape }}" data-label-dark="{{ t.theme_dark | escape }}" aria-label="{{ t.theme_light | escape }}" title="{{ t.theme_light | escape }}">

@@ -1,0 +1,17 @@
+---
+layout: portfolio
+permalink: /pt/metodologias/
+title: Metodologias | Dêivene T.
+description: 'Referências para organizar avaliações de segurança: uma metodologia
+  geral e trilhas de Windows, Linux, Active Directory e aplicações web.'
+language: pt
+lang: pt-BR
+nav_key: methodologies
+translations:
+  en: /metodologias/
+  pt: /pt/metodologias/
+  es: /es/metodologias/
+---
+{% assign language = page.language | default: 'en' %}
+{% assign t = site.data.portfolio_i18n[language] %}
+{% include portfolio-methodologies.html %}

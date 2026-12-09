@@ -51,10 +51,82 @@
       if (!nav.contains(event.target) && !navButton.contains(event.target)) closeNav();
     });
     if (window.matchMedia) {
-      var wide = window.matchMedia("(min-width: 901px)");
+      var wide = window.matchMedia("(min-width: 1101px)");
       if (wide.addEventListener) wide.addEventListener("change", closeNav);
     }
   }
+
+  var occupiedIds = Object.create(null);
+  var idCounts = Object.create(null);
+  document.querySelectorAll("[id]").forEach(function (element) {
+    occupiedIds[element.id] = true;
+    idCounts[element.id] = (idCounts[element.id] || 0) + 1;
+  });
+  function readingAnchorId(text) {
+    var normalized = typeof text.normalize === "function" ? text.normalize("NFD") : text;
+    var slug = normalized.toLowerCase().replace(/[\u0300-\u036f]/g, "")
+      .replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "").slice(0, 80);
+    var base = "section-" + (slug || "heading");
+    var candidate = base;
+    var suffix = 2;
+    while (occupiedIds[candidate] || document.getElementById(candidate)) {
+      candidate = base + "-" + suffix;
+      suffix += 1;
+    }
+    occupiedIds[candidate] = true;
+    return candidate;
+  }
+  document.querySelectorAll(".reading-article").forEach(function (article) {
+    var language = (root.lang || "en").toLowerCase().split("-")[0];
+    var fallbackTableLabels = { en: "Data table", pt: "Tabela de dados", es: "Tabla de datos" };
+    var tableLabel = article.dataset.tableLabel || fallbackTableLabels[language] || fallbackTableLabels.en;
+    article.querySelectorAll("table").forEach(function (table) {
+      if (table.closest(".reading-table")) return;
+      var wrapper = document.createElement("div");
+      var caption = table.caption ? table.caption.textContent.trim() : "";
+      wrapper.className = "reading-table";
+      wrapper.tabIndex = 0;
+      wrapper.setAttribute("role", "region");
+      wrapper.setAttribute("aria-label", caption || tableLabel);
+      table.parentNode.insertBefore(wrapper, table);
+      wrapper.appendChild(table);
+    });
+
+    var layout = article.closest(".reading-layout");
+    var toc = layout ? layout.querySelector("[data-reading-toc]") : null;
+    var list = toc ? toc.querySelector("[data-reading-toc-list]") : null;
+    if (!toc || !list || toc.dataset.readingTocReady === "true") return;
+    while (list.firstChild) list.removeChild(list.firstChild);
+    article.querySelectorAll("h2, h3").forEach(function (heading) {
+      var text = heading.textContent.trim();
+      if (!text) return;
+      var targetId = heading.id;
+      if (!targetId) {
+        targetId = readingAnchorId(text);
+        heading.id = targetId;
+      } else if (idCounts[targetId] > 1) {
+        // Preserve authored IDs while giving duplicate IDs distinct TOC targets.
+        var anchor = document.createElement("span");
+        targetId = readingAnchorId(text);
+        anchor.id = targetId;
+        anchor.className = "reading-anchor";
+        anchor.setAttribute("aria-hidden", "true");
+        heading.insertBefore(anchor, heading.firstChild);
+      }
+      var item = document.createElement("li");
+      var link = document.createElement("a");
+      if (heading.tagName === "H3") item.className = "toc-level-3";
+      link.setAttribute("href", "#" + encodeURIComponent(targetId));
+      link.textContent = text;
+      item.appendChild(link);
+      list.appendChild(item);
+    });
+    var hasHeadings = list.children.length > 0;
+    toc.hidden = !hasHeadings;
+    layout.classList.toggle("has-reading-toc", hasHeadings);
+    toc.dataset.readingTocReady = "true";
+  });
+
   var catalog = document.querySelector("[data-cert-catalog]");
   if (!catalog) return;
   var controls = catalog.querySelector("[data-catalog-controls]");

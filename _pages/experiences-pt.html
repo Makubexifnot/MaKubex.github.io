@@ -1,0 +1,17 @@
+---
+layout: portfolio
+permalink: /pt/experiencias/
+title: Experiências | Dêivene T.
+description: 'Minhas experiências com certificações: preparação, desafios, metodologia
+  e aprendizados ao longo do caminho.'
+language: pt
+lang: pt-BR
+nav_key: experiences
+translations:
+  en: /experiencias/
+  pt: /pt/experiencias/
+  es: /es/experiencias/
+---
+{% assign language = page.language | default: 'en' %}
+{% assign t = site.data.portfolio_i18n[language] %}
+{% include portfolio-experiences.html %}

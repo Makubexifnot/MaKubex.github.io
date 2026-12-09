@@ -1,0 +1,22 @@
+<div class="wrap">
+  <section class="page-hero collection-hero" aria-labelledby="methodologies-title">
+    <p class="eyebrow">{{ t.methodologies_kicker }}</p>
+    <h1 id="methodologies-title">{{ t.methodologies_heading }}<span class="accent">.</span></h1>
+    <p class="collection-intro">{{ t.methodologies_intro }}</p>
+    <p class="content-notice">{{ t.methodologies_notice }}</p>
+  </section>
+  <section class="collection-content" aria-label="{{ t.nav_methodologies | escape }}">
+    <div class="method-grid">
+      {% for method in site.data.portfolio_collections.methods %}
+      <article class="method-card">
+        <span class="method-card-icon" aria-hidden="true">{{ method.token }}</span>
+        {% if method.featured %}<p class="section-kicker">{{ t.method_featured_label }}</p>{% endif %}
+        <h2 class="method-card-title"><a href="{{ method.url | relative_url }}" hreflang="pt-BR">{{ method.title[language] }}</a></h2>
+        <p class="method-card-description">{{ method.description[language] }}</p>
+        <ul class="method-card-topics">{% for topic in method.topics[language] %}<li>{{ topic }}</li>{% endfor %}</ul>
+        <a class="method-card-link" href="{{ method.url | relative_url }}" hreflang="pt-BR">{{ t.method_read }}<span class="sr-only"> · {{ method.title[language] }}</span><span class="link-language" aria-hidden="true">PT</span><span aria-hidden="true"> →</span></a>
+      </article>
+      {% endfor %}
+    </div>
+  </section>
+</div>

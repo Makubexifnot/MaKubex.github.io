@@ -1,0 +1,17 @@
+---
+layout: portfolio
+permalink: /metodologias/
+title: Methodologies | Dêivene T.
+description: 'Structured notes for security assessments: a general approach and guides
+  for Windows, Linux, Active Directory, and web applications.'
+language: en
+lang: en
+nav_key: methodologies
+translations:
+  en: /metodologias/
+  pt: /pt/metodologias/
+  es: /es/metodologias/
+---
+{% assign language = page.language | default: 'en' %}
+{% assign t = site.data.portfolio_i18n[language] %}
+{% include portfolio-methodologies.html %}

@@ -18,5 +18,5 @@
     <noscript><p class="cert-note">{{ t.noscript }}</p></noscript>
   </section>
   <section class="difficulty-legend" aria-labelledby="difficulty-title"><div><p class="section-kicker">{{ t.legend_kicker }}</p><h2 id="difficulty-title">{{ t.legend_title }}</h2><p>{{ t.legend_text }}</p></div><div class="legend-items">{% for level in (1..5) %}<div class="legend-item"><strong>{{ t.difficulties[level] }}</strong><span>{{ t.legend_descriptions[level] }}</span></div>{% endfor %}</div></section>
-  <section class="contact-banner"><div><p class="section-kicker">{{ t.cert_contact_kicker }}</p><h2>{{ t.cert_contact_title }}</h2><p>{{ t.cert_contact_text }}</p></div><a class="button button-secondary" href="{{ '/experiencias/' | relative_url }}">{{ t.cert_contact_button }}<span class="link-language" aria-hidden="true">PT</span></a></section>
+  <section class="contact-banner"><div><p class="section-kicker">{{ t.cert_contact_kicker }}</p><h2>{{ t.cert_contact_title }}</h2><p>{{ t.cert_contact_text }}</p></div><a class="button button-secondary" href="{{ t.routes.experiences | relative_url }}">{{ t.cert_contact_button }}</a></section>
 </div>
