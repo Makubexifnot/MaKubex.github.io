@@ -201,6 +201,35 @@
     }
   },
   {
+    "id": "capv2",
+    "code": "CAPv2",
+    "name": "Certified AppSec Practitioner",
+    "provider": "The SecOps Group",
+    "token": "SEC",
+    "provider_key": "secops",
+    "area": "web",
+    "area_label": "Web & AppSec",
+    "focus": "Fundamentos de segurança de aplicações e análise de cenários.",
+    "difficulty": 1,
+    "difficulty_label": "Baixo",
+    "difficulty_note": "Estimativa apoiada no meu relato sobre CAPv2. O foco está em compreender fundamentos de AppSec e interpretar cenários, códigos e controles de segurança.",
+    "featured": false,
+    "story_url": "/experiencias/capv2/",
+    "official_url": "https://pentestingexams.com/certifications/essentials/certified-application-security-practitioner/",
+    "status": "completed",
+    "status_label": "Concluída",
+    "focus_i18n": {
+      "en": "Application security fundamentals and scenario analysis.",
+      "pt": "Fundamentos de segurança de aplicações e análise de cenários.",
+      "es": "Fundamentos de seguridad de aplicaciones y análisis de escenarios."
+    },
+    "difficulty_note_i18n": {
+      "en": "An estimate informed by my CAPv2 experience. The focus is on understanding AppSec fundamentals and interpreting scenarios, code and security controls.",
+      "pt": "Estimativa apoiada no meu relato sobre CAPv2. O foco está em compreender fundamentos de AppSec e interpretar cenários, códigos e controles de segurança.",
+      "es": "Estimación basada en mi experiencia con CAPv2. Se centra en comprender los fundamentos de AppSec e interpretar escenarios, código y controles de seguridad."
+    }
+  },
+  {
     "id": "cwes",
     "code": "CWES",
     "name": "Certified Web Exploitation Specialist",
