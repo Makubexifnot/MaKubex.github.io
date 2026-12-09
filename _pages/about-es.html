@@ -1,0 +1,17 @@
+---
+layout: portfolio
+permalink: /es/sobre/
+title: Sobre mí | Dêivene T.
+description: Conoce a Dêivene T., profesional de seguridad de la información que trabaja
+  en pruebas de intrusión, Purple Team y Red Team.
+language: es
+lang: es
+nav_key: portfolio
+translations:
+  en: /sobre/
+  pt: /pt/sobre/
+  es: /es/sobre/
+---
+{% assign language = page.language | default: 'en' %}
+{% assign t = site.data.portfolio_i18n[language] %}
+{% include portfolio-about.html %}

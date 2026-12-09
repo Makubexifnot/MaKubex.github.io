@@ -1,0 +1,34 @@
+{% assign language = page.language | default: 'en' %}
+{% assign t = site.data.portfolio_i18n[language] %}
+<!doctype html>
+<html lang="{{ page.lang | default: 'en' }}" data-theme="dark">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="dark light">
+    <meta name="theme-color" content="#10141d">
+    {% seo %}
+    {% if page.translations.en %}<link rel="alternate" hreflang="en" href="{{ page.translations.en | absolute_url }}">{% endif %}
+    {% if page.translations.pt %}<link rel="alternate" hreflang="pt-BR" href="{{ page.translations.pt | absolute_url }}">{% endif %}
+    {% if page.translations.es %}<link rel="alternate" hreflang="es" href="{{ page.translations.es | absolute_url }}">{% endif %}
+    {% if page.translations.en %}<link rel="alternate" hreflang="x-default" href="{{ page.translations.en | absolute_url }}">{% endif %}
+    <script>
+      (function () {
+        document.documentElement.classList.add('js');
+        var preference = null;
+        try { preference = window.localStorage.getItem('makubex-color-mode'); } catch (error) {}
+        document.documentElement.setAttribute('data-theme', preference === 'light' ? 'light' : 'dark');
+      }());
+    </script>
+    <link rel="stylesheet" href="{{ '/assets/css/portfolio.css' | relative_url }}">
+    <script src="{{ '/assets/js/portfolio.js' | relative_url }}" defer></script>
+  </head>
+  <body class="portfolio-body">
+    <a class="skip-link" href="#conteudo">{{ t.skip_link }}</a>
+    {% include portfolio-header.html %}
+    <main id="conteudo" class="portfolio-main" tabindex="-1">
+      {{ content }}
+    </main>
+    {% include portfolio-footer.html %}
+  </body>
+</html>

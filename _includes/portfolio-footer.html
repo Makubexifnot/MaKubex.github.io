@@ -1,0 +1,11 @@
+<footer class="portfolio-footer">
+  <div class="wrap footer-inner">
+    <div><a class="footer-name" href="{{ t.routes.home | relative_url }}">Dêivene T. <span>· Makubex</span></a><p>{{ t.footer_tagline }}</p>{% if t.footer_note %}<p class="footer-language-note">{{ t.footer_note }}</p>{% endif %}</div>
+    <nav class="footer-links" aria-label="{{ t.footer_nav_label | default: t.nav_portfolio | escape }}">
+      <a href="{{ t.routes.certifications | relative_url }}">{{ t.nav_certifications }}</a>
+      <a href="{{ t.routes.about | relative_url }}">{{ t.footer_about }}</a>
+      <a href="https://github.com/Makubexifnot" rel="me">{{ t.nav_github }}</a>
+    </nav>
+    <span class="footer-year">© {{ site.time | date: '%Y' }} Dêivene T.{% if t.footer_rights %} · {{ t.footer_rights }}{% endif %}</span>
+  </div>
+</footer>

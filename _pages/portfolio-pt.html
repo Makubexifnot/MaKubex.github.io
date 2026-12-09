@@ -1,0 +1,17 @@
+---
+layout: portfolio
+permalink: /pt/
+title: Portfólio | Dêivene T.
+description: Portfólio de Dêivene T., também conhecido como Makubex. Atuação em pentest,
+  Purple Team e Red Team, certificações e aprendizado contínuo.
+language: pt
+lang: pt-BR
+nav_key: portfolio
+translations:
+  en: /
+  pt: /pt/
+  es: /es/
+---
+{% assign language = page.language | default: 'en' %}
+{% assign t = site.data.portfolio_i18n[language] %}
+{% include portfolio-home.html %}

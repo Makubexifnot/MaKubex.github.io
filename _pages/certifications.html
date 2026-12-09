@@ -1,0 +1,17 @@
+---
+layout: portfolio
+permalink: /certificacoes/
+title: Certifications | Dêivene T.
+description: 'My security certification journey: completed certifications, ongoing
+  studies, estimated difficulty, and preparation stories.'
+language: en
+lang: en
+nav_key: certifications
+translations:
+  en: /certificacoes/
+  pt: /pt/certificacoes/
+  es: /es/certificaciones/
+---
+{% assign language = page.language | default: 'en' %}
+{% assign t = site.data.portfolio_i18n[language] %}
+{% include portfolio-certifications.html %}

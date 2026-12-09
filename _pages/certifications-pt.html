@@ -1,0 +1,17 @@
+---
+layout: portfolio
+permalink: /pt/certificacoes/
+title: Certificações | Dêivene T.
+description: 'Minha trajetória em certificações de segurança: conquistas, estudos
+  em andamento, dificuldade estimada e relatos de preparação.'
+language: pt
+lang: pt-BR
+nav_key: certifications
+translations:
+  en: /certificacoes/
+  pt: /pt/certificacoes/
+  es: /es/certificaciones/
+---
+{% assign language = page.language | default: 'en' %}
+{% assign t = site.data.portfolio_i18n[language] %}
+{% include portfolio-certifications.html %}

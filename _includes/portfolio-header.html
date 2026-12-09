@@ -1,0 +1,31 @@
+<header class="portfolio-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="{{ t.routes.home | relative_url }}" aria-label="Dêivene T. — {{ t.nav_portfolio | escape }}">
+      <span class="brand-mark" aria-hidden="true">m<span>.</span></span>
+      <span class="brand-copy"><span class="brand-name">Dêivene T.</span><span class="brand-alias">MAKUBEX</span></span>
+    </a>
+    <nav id="portfolio-navigation" class="portfolio-nav" aria-label="{{ t.nav_label | default: t.nav_portfolio | escape }}">
+      <a class="nav-link{% if page.nav_key == 'portfolio' %} is-active{% endif %}" href="{{ t.routes.home | relative_url }}"{% if page.nav_key == 'portfolio' %} aria-current="page"{% endif %}>{{ t.nav_portfolio }}</a>
+      <a class="nav-link{% if page.nav_key == 'certifications' %} is-active{% endif %}" href="{{ t.routes.certifications | relative_url }}"{% if page.nav_key == 'certifications' %} aria-current="page"{% endif %}>{{ t.nav_certifications }}</a>
+      <a class="nav-link{% if page.nav_key == 'experiences' %} is-active{% endif %}" href="{{ '/experiencias/' | relative_url }}" aria-label="{{ t.nav_experiences_aria | escape }}"{% if page.nav_key == 'experiences' %} aria-current="page"{% endif %}>{{ t.nav_experiences }}<span class="nav-language-note" aria-hidden="true">PT</span></a>
+      <a class="nav-link{% if page.nav_key == 'methodologies' %} is-active{% endif %}" href="{{ '/metodologias/' | relative_url }}" aria-label="{{ t.nav_methodologies_aria | escape }}"{% if page.nav_key == 'methodologies' %} aria-current="page"{% endif %}>{{ t.nav_methodologies }}<span class="nav-language-note" aria-hidden="true">PT</span></a>
+    </nav>
+    <div class="header-controls">
+      <a class="header-github" href="https://github.com/Makubexifnot" rel="me">{{ t.nav_github }}</a>
+      <nav class="language-switch" aria-label="{{ t.language_label | escape }}">
+        {% assign language_codes = 'en,pt,es' | split: ',' %}
+        {% for code in language_codes %}
+          {% case code %}{% when 'en' %}{% assign native_name = 'English' %}{% assign language_tag = 'en' %}{% when 'pt' %}{% assign native_name = 'Português' %}{% assign language_tag = 'pt-BR' %}{% when 'es' %}{% assign native_name = 'Español' %}{% assign language_tag = 'es' %}{% endcase %}
+          <a class="language-link{% if language == code %} is-active{% endif %}" href="{{ page.translations[code] | relative_url }}" hreflang="{{ language_tag }}" lang="{{ language_tag }}" aria-label="{{ native_name }}"{% if language == code %} aria-current="page"{% endif %}>{{ code | upcase }}</a>
+        {% endfor %}
+      </nav>
+      <button id="portfolio-theme-toggle" class="theme-switch" type="button" data-label-light="{{ t.theme_light | escape }}" data-label-dark="{{ t.theme_dark | escape }}" aria-label="{{ t.theme_light | escape }}" title="{{ t.theme_light | escape }}">
+        <svg class="theme-icon-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="3.75"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42" stroke-linecap="round"/></svg>
+        <svg class="theme-icon-moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M20.5 14.5A8.9 8.9 0 0 1 9.5 3.5a8.9 8.9 0 1 0 11 11Z" stroke-linejoin="round"/></svg>
+      </button>
+      <button id="portfolio-nav-toggle" class="nav-toggle" type="button" aria-controls="portfolio-navigation" aria-expanded="false" data-label-open="{{ t.menu_open | escape }}" data-label-close="{{ t.menu_close | escape }}" aria-label="{{ t.menu_open | escape }}">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+  </div>
+</header>

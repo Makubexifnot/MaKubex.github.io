@@ -1,0 +1,17 @@
+---
+layout: portfolio
+permalink: /es/certificaciones/
+title: Certificaciones | Dêivene T.
+description: 'Mi trayectoria en certificaciones de seguridad: logros, estudios en
+  curso, dificultad estimada y experiencias de preparación.'
+language: es
+lang: es
+nav_key: certifications
+translations:
+  en: /certificacoes/
+  pt: /pt/certificacoes/
+  es: /es/certificaciones/
+---
+{% assign language = page.language | default: 'en' %}
+{% assign t = site.data.portfolio_i18n[language] %}
+{% include portfolio-certifications.html %}

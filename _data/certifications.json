@@ -1,0 +1,259 @@
+[
+  {
+    "id": "cpts",
+    "code": "CPTS",
+    "name": "Certified Penetration Testing Specialist",
+    "provider": "Hack The Box",
+    "token": "HTB",
+    "provider_key": "htb",
+    "area": "pentest",
+    "area_label": "Pentest",
+    "focus": "Testes de intrusão em infraestrutura e documentação técnica.",
+    "difficulty": 4,
+    "difficulty_label": "Alto",
+    "difficulty_note": "Estimativa apoiada no meu relato. A profundidade técnica e, principalmente, a organização das evidências e do relatório foram desafios importantes da experiência.",
+    "featured": true,
+    "story_url": "/experiencias/cpts/",
+    "official_url": "https://help.hackthebox.com/en/articles/12741732-academy-certifications",
+    "status": "completed",
+    "status_label": "Concluída",
+    "focus_i18n": {
+      "en": "Infrastructure penetration testing and technical reporting.",
+      "pt": "Testes de intrusão em infraestrutura e documentação técnica.",
+      "es": "Pruebas de penetración en infraestructura e informes técnicos."
+    },
+    "difficulty_note_i18n": {
+      "en": "Estimate informed by my experience. Technical depth and, especially, organizing evidence and writing the report were significant challenges.",
+      "pt": "Estimativa apoiada no meu relato. A profundidade técnica e, principalmente, a organização das evidências e do relatório foram desafios importantes da experiência.",
+      "es": "Estimación basada en mi experiencia. La profundidad técnica y, sobre todo, la organización de las evidencias y del informe fueron retos importantes."
+    }
+  },
+  {
+    "id": "ecppt",
+    "code": "eCPPT",
+    "name": "Certified Professional Penetration Tester",
+    "provider": "INE Security",
+    "token": "INE",
+    "provider_key": "ine",
+    "area": "pentest",
+    "area_label": "Pentest",
+    "focus": "Avaliação de segurança em redes, aplicações e Active Directory.",
+    "difficulty": 2,
+    "difficulty_label": "Intermediário",
+    "difficulty_note": "Estimativa apoiada no meu relato de preparação. Exige conectar descobertas entre serviços e consolidar uma metodologia de avaliação.",
+    "featured": true,
+    "story_url": "/experiencias/ecppt/",
+    "official_url": "https://ine.com/security/certifications/ecppt-certification",
+    "status": "completed",
+    "status_label": "Concluída",
+    "focus_i18n": {
+      "en": "Security assessments of networks, applications, and Active Directory.",
+      "pt": "Avaliação de segurança em redes, aplicações e Active Directory.",
+      "es": "Evaluación de seguridad en redes, aplicaciones y Active Directory."
+    },
+    "difficulty_note_i18n": {
+      "en": "Estimate informed by my preparation experience. It requires connecting findings across services and developing a consistent assessment methodology.",
+      "pt": "Estimativa apoiada no meu relato de preparação. Exige conectar descobertas entre serviços e consolidar uma metodologia de avaliação.",
+      "es": "Estimación basada en mi experiencia de preparación. Requiere relacionar hallazgos entre servicios y consolidar una metodología de evaluación."
+    }
+  },
+  {
+    "id": "crta",
+    "code": "CRTA",
+    "name": "Certified Red Team Analyst",
+    "provider": "CyberWarFare Labs",
+    "token": "CWL",
+    "provider_key": "cwl",
+    "area": "red-team",
+    "area_label": "Red Team & AD",
+    "focus": "Fundamentos de Red Team e ambientes Active Directory.",
+    "difficulty": 2,
+    "difficulty_label": "Intermediário",
+    "difficulty_note": "Estimativa editorial considerando a base de redes, sistemas e identidade necessária para compreender cenários de Red Team.",
+    "featured": false,
+    "official_url": "https://cyberwarfare.live/product/red-team-analyst-crta/",
+    "status": "completed",
+    "status_label": "Concluída",
+    "focus_i18n": {
+      "en": "Red Team fundamentals and Active Directory environments.",
+      "pt": "Fundamentos de Red Team e ambientes Active Directory.",
+      "es": "Fundamentos de Red Team y entornos de Active Directory."
+    },
+    "difficulty_note_i18n": {
+      "en": "Editorial estimate based on the networking, systems, and identity knowledge needed to understand Red Team scenarios.",
+      "pt": "Estimativa editorial considerando a base de redes, sistemas e identidade necessária para compreender cenários de Red Team.",
+      "es": "Estimación editorial que considera los conocimientos de redes, sistemas e identidad necesarios para comprender escenarios de Red Team."
+    }
+  },
+  {
+    "id": "ejpt",
+    "code": "eJPT",
+    "name": "Junior Penetration Tester",
+    "provider": "INE Security",
+    "token": "INE",
+    "provider_key": "ine",
+    "area": "pentest",
+    "area_label": "Pentest",
+    "focus": "Fundamentos de testes de intrusão e análise de ambientes.",
+    "difficulty": 1,
+    "difficulty_label": "Baixo",
+    "difficulty_note": "Estimativa apoiada no meu relato. Uma etapa acessível para consolidar os fundamentos e praticar uma metodologia de pentest.",
+    "featured": false,
+    "story_url": "/experiencias/ejpt/",
+    "official_url": "https://ine.com/security/certifications/ejpt-certification",
+    "status": "completed",
+    "status_label": "Concluída",
+    "focus_i18n": {
+      "en": "Penetration testing fundamentals and environment analysis.",
+      "pt": "Fundamentos de testes de intrusão e análise de ambientes.",
+      "es": "Fundamentos de pruebas de penetración y análisis de entornos."
+    },
+    "difficulty_note_i18n": {
+      "en": "Estimate informed by my experience. An accessible step for consolidating the fundamentals and practicing a penetration testing methodology.",
+      "pt": "Estimativa apoiada no meu relato. Uma etapa acessível para consolidar os fundamentos e praticar uma metodologia de pentest.",
+      "es": "Estimación basada en mi experiencia. Una etapa accesible para consolidar los fundamentos y practicar una metodología de pruebas de penetración."
+    }
+  },
+  {
+    "id": "web-rta",
+    "code": "WEB-RTA",
+    "name": "Certified Web Red Team Analyst",
+    "provider": "CyberWarFare Labs",
+    "token": "CWL",
+    "provider_key": "cwl",
+    "area": "web",
+    "area_label": "Web & AppSec",
+    "focus": "Análise de segurança e fundamentos de testes em aplicações web.",
+    "difficulty": 2,
+    "difficulty_label": "Intermediário",
+    "difficulty_note": "Estimativa editorial considerando a compreensão de aplicações web, seus controles e a interpretação dos resultados de testes.",
+    "featured": false,
+    "official_url": "https://cyberwarfare.live/product/web-red-team-analyst-web-rta/",
+    "status": "completed",
+    "status_label": "Concluída",
+    "focus_i18n": {
+      "en": "Security analysis and testing fundamentals for web applications.",
+      "pt": "Análise de segurança e fundamentos de testes em aplicações web.",
+      "es": "Análisis de seguridad y fundamentos de pruebas en aplicaciones web."
+    },
+    "difficulty_note_i18n": {
+      "en": "Editorial estimate based on understanding web applications, their controls, and the interpretation of test results.",
+      "pt": "Estimativa editorial considerando a compreensão de aplicações web, seus controles e a interpretação dos resultados de testes.",
+      "es": "Estimación editorial que considera la comprensión de las aplicaciones web, sus controles y la interpretación de los resultados de las pruebas."
+    }
+  },
+  {
+    "id": "capen",
+    "code": "CAPen",
+    "name": "Certified AppSec Pentester",
+    "provider": "The SecOps Group",
+    "token": "SEC",
+    "provider_key": "secops",
+    "area": "web",
+    "area_label": "Web & AppSec",
+    "focus": "Segurança de aplicações e avaliação prática de vulnerabilidades web.",
+    "difficulty": 3,
+    "difficulty_label": "Intermediário-Alto",
+    "difficulty_note": "Estimativa apoiada no meu relato. A autonomia e a gestão do tempo durante a avaliação foram os principais desafios da experiência.",
+    "featured": true,
+    "story_url": "/experiencias/capen/",
+    "official_url": "https://pentestingexams.com/certifications/professional/certified-appsec-pentester/",
+    "status": "completed",
+    "status_label": "Concluída",
+    "focus_i18n": {
+      "en": "Application security and practical assessment of web vulnerabilities.",
+      "pt": "Segurança de aplicações e avaliação prática de vulnerabilidades web.",
+      "es": "Seguridad de aplicaciones y evaluación práctica de vulnerabilidades web."
+    },
+    "difficulty_note_i18n": {
+      "en": "Estimate informed by my experience. Working independently and managing time during the assessment were the main challenges.",
+      "pt": "Estimativa apoiada no meu relato. A autonomia e a gestão do tempo durante a avaliação foram os principais desafios da experiência.",
+      "es": "Estimación basada en mi experiencia. La autonomía y la gestión del tiempo durante la evaluación fueron los principales retos."
+    }
+  },
+  {
+    "id": "cnsp",
+    "code": "CNSP",
+    "name": "Certified Network Security Practitioner",
+    "provider": "The SecOps Group",
+    "token": "SEC",
+    "provider_key": "secops",
+    "area": "fundamentals",
+    "area_label": "Redes & Fundamentos",
+    "focus": "Protocolos, arquitetura de redes e princípios de segurança.",
+    "difficulty": 1,
+    "difficulty_label": "Baixo",
+    "difficulty_note": "Estimativa apoiada no meu relato. O foco está nos fundamentos de redes e na interpretação de conceitos e cenários de segurança.",
+    "featured": false,
+    "story_url": "/experiencias/cnsp/",
+    "official_url": "https://pentestingexams.com/certifications/essentials/certified-network-security-practitioner/",
+    "status": "completed",
+    "status_label": "Concluída",
+    "focus_i18n": {
+      "en": "Protocols, network architecture, and security principles.",
+      "pt": "Protocolos, arquitetura de redes e princípios de segurança.",
+      "es": "Protocolos, arquitectura de redes y principios de seguridad."
+    },
+    "difficulty_note_i18n": {
+      "en": "Estimate informed by my experience. The focus is on networking fundamentals and interpreting security concepts and scenarios.",
+      "pt": "Estimativa apoiada no meu relato. O foco está nos fundamentos de redes e na interpretação de conceitos e cenários de segurança.",
+      "es": "Estimación basada en mi experiencia. El enfoque está en los fundamentos de redes y en la interpretación de conceptos y escenarios de seguridad."
+    }
+  },
+  {
+    "id": "cwes",
+    "code": "CWES",
+    "name": "Certified Web Exploitation Specialist",
+    "provider": "Hack The Box",
+    "token": "HTB",
+    "provider_key": "htb",
+    "area": "web",
+    "area_label": "Web & AppSec",
+    "focus": "Aplicações web, APIs e análise de vulnerabilidades.",
+    "difficulty": 4,
+    "difficulty_label": "Alto",
+    "difficulty_note": "Estimativa editorial durante os estudos, baseada na profundidade dos testes web e na autonomia necessária para analisar aplicações. A avaliação poderá ser revista após o exame.",
+    "featured": false,
+    "official_url": "https://help.hackthebox.com/en/articles/12741732-academy-certifications",
+    "status": "progress",
+    "status_label": "Em andamento",
+    "focus_i18n": {
+      "en": "Web applications, APIs, and vulnerability analysis.",
+      "pt": "Aplicações web, APIs e análise de vulnerabilidades.",
+      "es": "Aplicaciones web, APIs y análisis de vulnerabilidades."
+    },
+    "difficulty_note_i18n": {
+      "en": "Editorial estimate while studying, based on the depth of web testing and the independence needed to analyze applications. This rating may be revised after the exam.",
+      "pt": "Estimativa editorial durante os estudos, baseada na profundidade dos testes web e na autonomia necessária para analisar aplicações. A avaliação poderá ser revista após o exame.",
+      "es": "Estimación editorial durante los estudios, basada en la profundidad de las pruebas web y la autonomía necesaria para analizar aplicaciones. La valoración podrá revisarse después del examen."
+    }
+  },
+  {
+    "id": "cjca",
+    "code": "CJCA",
+    "name": "Certified Junior Cybersecurity Associate",
+    "provider": "Hack The Box",
+    "token": "HTB",
+    "provider_key": "htb",
+    "area": "fundamentals",
+    "area_label": "Fundamentos",
+    "focus": "Fundamentos de segurança ofensiva e defensiva.",
+    "difficulty": 1,
+    "difficulty_label": "Baixo",
+    "difficulty_note": "Estimativa editorial durante os estudos, considerando o caráter introdutório e a base de conhecimentos de segurança ofensiva e defensiva. A avaliação poderá ser revista após o exame.",
+    "featured": false,
+    "official_url": "https://help.hackthebox.com/en/articles/12741732-academy-certifications",
+    "status": "progress",
+    "status_label": "Em andamento",
+    "focus_i18n": {
+      "en": "Offensive and defensive cybersecurity fundamentals.",
+      "pt": "Fundamentos de segurança ofensiva e defensiva.",
+      "es": "Fundamentos de seguridad ofensiva y defensiva."
+    },
+    "difficulty_note_i18n": {
+      "en": "Editorial estimate while studying, based on the introductory scope and foundational offensive and defensive security knowledge. This rating may be revised after the exam.",
+      "pt": "Estimativa editorial durante os estudos, considerando o caráter introdutório e a base de conhecimentos de segurança ofensiva e defensiva. A avaliação poderá ser revista após o exame.",
+      "es": "Estimación editorial durante los estudios, que considera el carácter introductorio y los conocimientos básicos de seguridad ofensiva y defensiva. La valoración podrá revisarse después del examen."
+    }
+  }
+]

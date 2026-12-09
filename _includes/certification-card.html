@@ -1,0 +1,26 @@
+{% assign cert = include.cert %}
+{% assign area_label = t.areas[cert.area] %}
+{% assign status_label = t.statuses[cert.status] %}
+{% assign focus = cert.focus_i18n[language] %}
+<article class="cert-card" data-cert-id="{{ cert.id }}" data-area="{{ cert.area }}" data-difficulty="{{ cert.difficulty }}" data-provider="{{ cert.provider_key }}" data-status="{{ cert.status }}" data-name="{{ cert.code | escape }}" data-search="{{ cert.code | append: ' ' | append: cert.name | append: ' ' | append: cert.provider | append: ' ' | append: area_label | append: ' ' | append: focus | escape }}">
+  <div class="cert-identity">
+    <span class="provider-token provider-{{ cert.provider_key }}" aria-hidden="true">{{ cert.token }}</span>
+    <span class="status-badge status-{{ cert.status }}">{% if cert.status == 'completed' %}<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m6 12 4 4 8-8"/></svg>{% else %}<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/></svg>{% endif %}{{ status_label }}</span>
+  </div>
+  <p class="cert-provider">{{ cert.provider }}</p>
+  <h3 class="cert-code">{{ cert.code }}</h3>
+  <p class="cert-name">{{ cert.name }}</p>
+  <div class="cert-tags"><span class="tag">{{ area_label }}</span></div>
+  {% unless include.compact %}<p class="cert-focus">{{ focus }}</p>{% endunless %}
+  <div class="cert-meta">
+    <div class="difficulty" data-level="{{ cert.difficulty }}">
+      <span class="difficulty-label"><span>{{ t.difficulty_label }}</span><strong>{{ t.difficulties[cert.difficulty] }}</strong></span>
+      <span class="difficulty-bars" aria-hidden="true">{% for step in (1..5) %}<span class="difficulty-bar{% if step <= cert.difficulty %} is-filled{% endif %}"></span>{% endfor %}</span>
+    </div>
+  </div>
+  {% unless include.compact %}<details class="cert-details"><summary>{{ t.difficulty_about }}</summary><p>{{ cert.difficulty_note_i18n[language] }}</p></details>{% endunless %}
+  <div class="cert-card-footer">
+    {% if cert.story_url %}<a class="text-link" href="{{ cert.story_url | relative_url }}">{{ t.story_read }}<span class="sr-only"> — {{ cert.code }}, {{ t.journal_language }}</span><span class="link-language" aria-hidden="true">PT</span></a>{% else %}<span class="cert-note">{{ t.story_pending }}</span>{% endif %}
+    <a class="cert-official" href="{{ cert.official_url }}" target="_blank" rel="noopener noreferrer">{{ t.official_link }}<span class="sr-only"> — {{ cert.code }} ({{ t.new_tab }})</span></a>
+  </div>
+</article>

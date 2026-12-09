@@ -1,11 +1,11 @@
 main:
-  - title: "Início"
+  - title: "Portfólio"
     url: /
-  - title: "Metodologias"
-    url: /metodologias/
+  - title: "Certifications"
+    url: /certificacoes/
   - title: "Experiências"
     url: /experiencias/
-  - title: "Certificações"
-    url: /certificacoes/
+  - title: "Metodologias"
+    url: /metodologias/
   - title: "Sobre"
     url: /sobre/

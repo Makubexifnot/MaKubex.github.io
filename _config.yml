@@ -3,19 +3,17 @@
 remote_theme: "mmistakes/minimal-mistakes@4.28.1"
 minimal_mistakes_skin: "default"
 locale: "pt-BR"
-title: "Makubex | Offensive Security Journal"
+title: "Dêivene T. | Makubex"
 title_separator: "|"
-subtitle: "Certificações, experiências e aprendizados"
-description: "Experiências reais em certificações de segurança ofensiva."
+subtitle: "Segurança ofensiva, certificações e aprendizados"
+description: "Portfólio de Dêivene T., com atuação em pentest, Purple Team e Red Team. Certificações, experiências e aprendizados em segurança ofensiva."
 url: "https://Makubexifnot.github.io"
 baseurl: "/MaKubex.github.io"
 repository: "Makubexifnot/MaKubex.github.io"
-name: "Makubex"
+name: "Dêivene T."
 
 # URLs legíveis e índice de artigos
 permalink: /:categories/:title/
-paginate: 6
-paginate_path: /page:num/
 words_per_minute: 180
 search: true
 search_full_content: true
@@ -25,13 +23,12 @@ read_more: "enabled"
 # Plugins suportados no GitHub Pages
 plugins:
   - jekyll-include-cache
-  - jekyll-paginate
   - jekyll-sitemap
   - jekyll-seo-tag
 
 # Autor e perfil lateral
 author:
-  name: "Makubex"
+  name: "Dêivene T."
   avatar: "https://github.com/Makubexifnot.png"
   bio: "Purple Team / Red Team • Aprendizado contínuo em segurança ofensiva."
   location: "Brasil"
