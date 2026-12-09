@@ -34,7 +34,13 @@ A página principal e a interface padrão são em **inglês**, com opções de n
 
 O repositório não declara uma versão mínima de Ruby e não possui `Gemfile.lock` versionado. Os comandos de desenvolvimento abaixo representam o fluxo esperado com o Gemfile existente; instalação, build e pré-visualização não foram executados na revisão desta documentação.
 
-## Desenvolvimento local
+## Modo de uso
+
+Para consultar o portfólio, use o endereço configurado no início deste README. Para editar o projeto, prepare uma cópia local com os [pré-requisitos e dependências](#tecnologias-e-dependências) e siga o fluxo abaixo.
+
+Após abrir a pré-visualização, altere os arquivos-fonte indicados em [Manutenção do conteúdo](#manutenção-do-conteúdo) e confira a página correspondente no navegador. Os comandos abaixo documentam o fluxo esperado; sua execução não foi testada nesta revisão.
+
+### Desenvolvimento local
 
 Pré-requisitos: Git, Ruby e Bundler compatíveis com as dependências resolvidas pelo Gemfile.
 
