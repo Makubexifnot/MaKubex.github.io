@@ -9,12 +9,12 @@
     "area": "pentest",
     "area_label": "Pentest",
     "focus": "Testes de intrusão em infraestrutura e documentação técnica.",
-    "difficulty": 4,
-    "difficulty_label": "Alto",
-    "difficulty_note": "Estimativa apoiada no meu relato. A profundidade técnica e, principalmente, a organização das evidências e do relatório foram desafios importantes da experiência.",
+    "difficulty": 3,
+    "difficulty_label": "Intermediária-alta",
+    "difficulty_note": "Intermediária-alta nesta escala editorial: combina web, infraestrutura e Active Directory com avaliação prática e relatório profissional. A HTB a posiciona oficialmente no nível intermediário.",
     "featured": true,
     "story_url": "/experiencias/cpts/",
-    "official_url": "https://help.hackthebox.com/en/articles/12741732-academy-certifications",
+    "official_url": "https://academy.hackthebox.com/preview/certifications/htb-certified-penetration-testing-specialist",
     "status": "completed",
     "status_label": "Concluída",
     "focus_i18n": {
@@ -23,9 +23,9 @@
       "es": "Pruebas de penetración en infraestructura e informes técnicos."
     },
     "difficulty_note_i18n": {
-      "en": "Estimate informed by my experience. Technical depth and, especially, organizing evidence and writing the report were significant challenges.",
-      "pt": "Estimativa apoiada no meu relato. A profundidade técnica e, principalmente, a organização das evidências e do relatório foram desafios importantes da experiência.",
-      "es": "Estimación basada en mi experiencia. La profundidad técnica y, sobre todo, la organización de las evidencias y del informe fueron retos importantes."
+      "en": "Upper-intermediate on this editorial scale: combines web, infrastructure and Active Directory with practical assessment and professional reporting. HTB officially positions it at intermediate level.",
+      "pt": "Intermediária-alta nesta escala editorial: combina web, infraestrutura e Active Directory com avaliação prática e relatório profissional. A HTB a posiciona oficialmente no nível intermediário.",
+      "es": "Intermedia-alta en esta escala editorial: combina web, infraestructura y Active Directory con evaluación práctica e informe profesional. HTB la sitúa oficialmente en el nivel intermedio."
     }
   },
   {
@@ -39,8 +39,8 @@
     "area_label": "Pentest",
     "focus": "Avaliação de segurança em redes, aplicações e Active Directory.",
     "difficulty": 2,
-    "difficulty_label": "Intermediário",
-    "difficulty_note": "Estimativa apoiada no meu relato de preparação. Exige conectar descobertas entre serviços e consolidar uma metodologia de avaliação.",
+    "difficulty_label": "Intermediária",
+    "difficulty_note": "Avaliação prática de nível profissional, com cobertura de redes, sistemas, aplicações web e Active Directory. Classificada como intermediária nesta comparação.",
     "featured": true,
     "story_url": "/experiencias/ecppt/",
     "official_url": "https://ine.com/security/certifications/ecppt-certification",
@@ -52,9 +52,9 @@
       "es": "Evaluación de seguridad en redes, aplicaciones y Active Directory."
     },
     "difficulty_note_i18n": {
-      "en": "Estimate informed by my preparation experience. It requires connecting findings across services and developing a consistent assessment methodology.",
-      "pt": "Estimativa apoiada no meu relato de preparação. Exige conectar descobertas entre serviços e consolidar uma metodologia de avaliação.",
-      "es": "Estimación basada en mi experiencia de preparación. Requiere relacionar hallazgos entre servicios y consolidar una metodología de evaluación."
+      "en": "A professional-level practical assessment covering networks, systems, web applications and Active Directory. Rated intermediate in this comparison.",
+      "pt": "Avaliação prática de nível profissional, com cobertura de redes, sistemas, aplicações web e Active Directory. Classificada como intermediária nesta comparação.",
+      "es": "Evaluación práctica de nivel profesional que abarca redes, sistemas, aplicaciones web y Active Directory. Clasificada como intermedia en esta comparación."
     }
   },
   {
@@ -67,9 +67,9 @@
     "area": "red-team",
     "area_label": "Red Team & AD",
     "focus": "Fundamentos de Red Team e ambientes Active Directory.",
-    "difficulty": 2,
-    "difficulty_label": "Intermediário",
-    "difficulty_note": "Estimativa editorial considerando a base de redes, sistemas e identidade necessária para compreender cenários de Red Team.",
+    "difficulty": 1,
+    "difficulty_label": "Fundamental",
+    "difficulty_note": "Formação de entrada em Red Team, com laboratório e exame prático. Esta estimativa comparativa considera o público e o escopo descritos pela CWL.",
     "featured": false,
     "official_url": "https://cyberwarfare.live/product/red-team-analyst-crta/",
     "status": "completed",
@@ -80,9 +80,9 @@
       "es": "Fundamentos de Red Team y entornos de Active Directory."
     },
     "difficulty_note_i18n": {
-      "en": "Editorial estimate based on the networking, systems, and identity knowledge needed to understand Red Team scenarios.",
-      "pt": "Estimativa editorial considerando a base de redes, sistemas e identidade necessária para compreender cenários de Red Team.",
-      "es": "Estimación editorial que considera los conocimientos de redes, sistemas e identidad necesarios para comprender escenarios de Red Team."
+      "en": "An introductory Red Team program with labs and a practical examination. This comparative estimate reflects the audience and scope described by CWL.",
+      "pt": "Formação de entrada em Red Team, com laboratório e exame prático. Esta estimativa comparativa considera o público e o escopo descritos pela CWL.",
+      "es": "Formación de entrada en Red Team, con laboratorio y examen práctico. Esta estimación comparativa considera el público y el alcance descritos por CWL."
     }
   },
   {
@@ -96,8 +96,8 @@
     "area_label": "Pentest",
     "focus": "Fundamentos de testes de intrusão e análise de ambientes.",
     "difficulty": 1,
-    "difficulty_label": "Baixo",
-    "difficulty_note": "Estimativa apoiada no meu relato. Uma etapa acessível para consolidar os fundamentos e praticar uma metodologia de pentest.",
+    "difficulty_label": "Fundamental",
+    "difficulty_note": "Certificação prática de entrada para pentest. A INE recomenda fundamentos de redes e sistemas; a avaliação cobre metodologia, hosts, redes e aplicações web.",
     "featured": false,
     "story_url": "/experiencias/ejpt/",
     "official_url": "https://ine.com/security/certifications/ejpt-certification",
@@ -109,9 +109,9 @@
       "es": "Fundamentos de pruebas de penetración y análisis de entornos."
     },
     "difficulty_note_i18n": {
-      "en": "Estimate informed by my experience. An accessible step for consolidating the fundamentals and practicing a penetration testing methodology.",
-      "pt": "Estimativa apoiada no meu relato. Uma etapa acessível para consolidar os fundamentos e praticar uma metodologia de pentest.",
-      "es": "Estimación basada en mi experiencia. Una etapa accesible para consolidar los fundamentos y practicar una metodología de pruebas de penetración."
+      "en": "An entry-level practical penetration testing certification. INE recommends networking and systems fundamentals; the assessment covers methodology, hosts, networks and web applications.",
+      "pt": "Certificação prática de entrada para pentest. A INE recomenda fundamentos de redes e sistemas; a avaliação cobre metodologia, hosts, redes e aplicações web.",
+      "es": "Certificación práctica de entrada al pentesting. INE recomienda fundamentos de redes y sistemas; la evaluación abarca metodología, equipos, redes y aplicaciones web."
     }
   },
   {
@@ -124,9 +124,9 @@
     "area": "web",
     "area_label": "Web & AppSec",
     "focus": "Análise de segurança e fundamentos de testes em aplicações web.",
-    "difficulty": 2,
-    "difficulty_label": "Intermediário",
-    "difficulty_note": "Estimativa editorial considerando a compreensão de aplicações web, seus controles e a interpretação dos resultados de testes.",
+    "difficulty": 1,
+    "difficulty_label": "Fundamental",
+    "difficulty_note": "Formação introdutória em pentest de aplicações web, com laboratório e exame prático. Esta estimativa comparativa considera o público e o escopo descritos pela CWL.",
     "featured": false,
     "official_url": "https://cyberwarfare.live/product/web-red-team-analyst-web-rta/",
     "status": "completed",
@@ -137,9 +137,9 @@
       "es": "Análisis de seguridad y fundamentos de pruebas en aplicaciones web."
     },
     "difficulty_note_i18n": {
-      "en": "Editorial estimate based on understanding web applications, their controls, and the interpretation of test results.",
-      "pt": "Estimativa editorial considerando a compreensão de aplicações web, seus controles e a interpretação dos resultados de testes.",
-      "es": "Estimación editorial que considera la comprensión de las aplicaciones web, sus controles y la interpretación de los resultados de las pruebas."
+      "en": "Introductory web application penetration testing training with labs and a practical examination. This comparative estimate reflects the audience and scope described by CWL.",
+      "pt": "Formação introdutória em pentest de aplicações web, com laboratório e exame prático. Esta estimativa comparativa considera o público e o escopo descritos pela CWL.",
+      "es": "Formación introductoria en pruebas de intrusión de aplicaciones web, con laboratorio y examen práctico. Esta estimación comparativa considera el público y el alcance descritos por CWL."
     }
   },
   {
@@ -152,9 +152,9 @@
     "area": "web",
     "area_label": "Web & AppSec",
     "focus": "Segurança de aplicações e avaliação prática de vulnerabilidades web.",
-    "difficulty": 3,
-    "difficulty_label": "Intermediário-Alto",
-    "difficulty_note": "Estimativa apoiada no meu relato. A autonomia e a gestão do tempo durante a avaliação foram os principais desafios da experiência.",
+    "difficulty": 2,
+    "difficulty_label": "Intermediária",
+    "difficulty_note": "Exame oficialmente intermediário, prático e voltado a quem já tem experiência em pentest de aplicações.",
     "featured": true,
     "story_url": "/experiencias/capen/",
     "official_url": "https://pentestingexams.com/certifications/professional/certified-appsec-pentester/",
@@ -166,9 +166,9 @@
       "es": "Seguridad de aplicaciones y evaluación práctica de vulnerabilidades web."
     },
     "difficulty_note_i18n": {
-      "en": "Estimate informed by my experience. Working independently and managing time during the assessment were the main challenges.",
-      "pt": "Estimativa apoiada no meu relato. A autonomia e a gestão do tempo durante a avaliação foram os principais desafios da experiência.",
-      "es": "Estimación basada en mi experiencia. La autonomía y la gestión del tiempo durante la evaluación fueron los principales retos."
+      "en": "Officially intermediate, with a practical exam aimed at candidates who already have application pentesting experience.",
+      "pt": "Exame oficialmente intermediário, prático e voltado a quem já tem experiência em pentest de aplicações.",
+      "es": "Examen oficialmente intermedio y práctico, dirigido a quienes ya tienen experiencia en pruebas de intrusión de aplicaciones."
     }
   },
   {
@@ -182,8 +182,8 @@
     "area_label": "Redes & Fundamentos",
     "focus": "Protocolos, arquitetura de redes e princípios de segurança.",
     "difficulty": 1,
-    "difficulty_label": "Baixo",
-    "difficulty_note": "Estimativa apoiada no meu relato. O foco está nos fundamentos de redes e na interpretação de conceitos e cenários de segurança.",
+    "difficulty_label": "Fundamental",
+    "difficulty_note": "Avaliação inicial dos fundamentos de segurança de redes, com questões conceituais e situacionais. Experiência profissional em pentest não é exigida.",
     "featured": false,
     "story_url": "/experiencias/cnsp/",
     "official_url": "https://pentestingexams.com/certifications/essentials/certified-network-security-practitioner/",
@@ -195,9 +195,9 @@
       "es": "Protocolos, arquitectura de redes y principios de seguridad."
     },
     "difficulty_note_i18n": {
-      "en": "Estimate informed by my experience. The focus is on networking fundamentals and interpreting security concepts and scenarios.",
-      "pt": "Estimativa apoiada no meu relato. O foco está nos fundamentos de redes e na interpretação de conceitos e cenários de segurança.",
-      "es": "Estimación basada en mi experiencia. El enfoque está en los fundamentos de redes y en la interpretación de conceptos y escenarios de seguridad."
+      "en": "An entry-level assessment of network security fundamentals through conceptual and scenario-based questions. Professional pentesting experience is not required.",
+      "pt": "Avaliação inicial dos fundamentos de segurança de redes, com questões conceituais e situacionais. Experiência profissional em pentest não é exigida.",
+      "es": "Evaluación inicial de los fundamentos de seguridad de redes mediante preguntas conceptuales y situacionales. No exige experiencia profesional en pruebas de intrusión."
     }
   },
   {
@@ -211,8 +211,8 @@
     "area_label": "Web & AppSec",
     "focus": "Fundamentos de segurança de aplicações e análise de cenários.",
     "difficulty": 1,
-    "difficulty_label": "Baixo",
-    "difficulty_note": "Estimativa apoiada no meu relato sobre CAPv2. O foco está em compreender fundamentos de AppSec e interpretar cenários, códigos e controles de segurança.",
+    "difficulty_label": "Fundamental",
+    "difficulty_note": "Fundamentos de AppSec avaliados por questões conceituais e situacionais. O provedor posiciona a CAP no nível inicial; CAPv2 identifica a versão registrada neste portfólio.",
     "featured": false,
     "story_url": "/experiencias/capv2/",
     "official_url": "https://pentestingexams.com/certifications/essentials/certified-application-security-practitioner/",
@@ -224,9 +224,9 @@
       "es": "Fundamentos de seguridad de aplicaciones y análisis de escenarios."
     },
     "difficulty_note_i18n": {
-      "en": "An estimate informed by my CAPv2 experience. The focus is on understanding AppSec fundamentals and interpreting scenarios, code and security controls.",
-      "pt": "Estimativa apoiada no meu relato sobre CAPv2. O foco está em compreender fundamentos de AppSec e interpretar cenários, códigos e controles de segurança.",
-      "es": "Estimación basada en mi experiencia con CAPv2. Se centra en comprender los fundamentos de AppSec e interpretar escenarios, código y controles de seguridad."
+      "en": "AppSec fundamentals assessed through conceptual and scenario-based questions. The provider positions CAP at entry level; CAPv2 identifies the version listed in this portfolio.",
+      "pt": "Fundamentos de AppSec avaliados por questões conceituais e situacionais. O provedor posiciona a CAP no nível inicial; CAPv2 identifica a versão registrada neste portfólio.",
+      "es": "Fundamentos de AppSec evaluados mediante preguntas conceptuales y situacionales. El proveedor sitúa CAP en el nivel inicial; CAPv2 identifica la versión registrada en este portafolio."
     }
   },
   {
@@ -239,11 +239,11 @@
     "area": "web",
     "area_label": "Web & AppSec",
     "focus": "Aplicações web, APIs e análise de vulnerabilidades.",
-    "difficulty": 4,
-    "difficulty_label": "Alto",
-    "difficulty_note": "Estimativa editorial durante os estudos, baseada na profundidade dos testes web e na autonomia necessária para analisar aplicações. A avaliação poderá ser revista após o exame.",
+    "difficulty": 2,
+    "difficulty_label": "Intermediária",
+    "difficulty_note": "Avaliação provisória durante os estudos. A HTB posiciona a CWES no nível intermediário, com profundidade em web e APIs, testes práticos e relatório profissional.",
     "featured": false,
-    "official_url": "https://help.hackthebox.com/en/articles/12741732-academy-certifications",
+    "official_url": "https://academy.hackthebox.com/preview/certifications/htb-certified-web-exploitation-specialist",
     "status": "progress",
     "status_label": "Em andamento",
     "focus_i18n": {
@@ -252,9 +252,9 @@
       "es": "Aplicaciones web, APIs y análisis de vulnerabilidades."
     },
     "difficulty_note_i18n": {
-      "en": "Editorial estimate while studying, based on the depth of web testing and the independence needed to analyze applications. This rating may be revised after the exam.",
-      "pt": "Estimativa editorial durante os estudos, baseada na profundidade dos testes web e na autonomia necessária para analisar aplicações. A avaliação poderá ser revista após o exame.",
-      "es": "Estimación editorial durante los estudios, basada en la profundidad de las pruebas web y la autonomía necesaria para analizar aplicaciones. La valoración podrá revisarse después del examen."
+      "en": "Provisional rating while studying. HTB positions CWES at intermediate level, with in-depth web and API assessment, practical testing and professional reporting.",
+      "pt": "Avaliação provisória durante os estudos. A HTB posiciona a CWES no nível intermediário, com profundidade em web e APIs, testes práticos e relatório profissional.",
+      "es": "Valoración provisional durante los estudios. HTB sitúa CWES en el nivel intermedio, con profundidad en web y API, pruebas prácticas e informe profesional."
     }
   },
   {
@@ -268,10 +268,10 @@
     "area_label": "Fundamentos",
     "focus": "Fundamentos de segurança ofensiva e defensiva.",
     "difficulty": 1,
-    "difficulty_label": "Baixo",
-    "difficulty_note": "Estimativa editorial durante os estudos, considerando o caráter introdutório e a base de conhecimentos de segurança ofensiva e defensiva. A avaliação poderá ser revista após o exame.",
+    "difficulty_label": "Fundamental",
+    "difficulty_note": "Avaliação provisória durante os estudos. Nível fundamental para iniciar na área, combinando bases ofensivas e defensivas com avaliação prática, análise de alertas e relatório profissional.",
     "featured": false,
-    "official_url": "https://help.hackthebox.com/en/articles/12741732-academy-certifications",
+    "official_url": "https://academy.hackthebox.com/preview/certifications/htb-certified-junior-cybersecurity-associate",
     "status": "progress",
     "status_label": "Em andamento",
     "focus_i18n": {
@@ -280,9 +280,9 @@
       "es": "Fundamentos de seguridad ofensiva y defensiva."
     },
     "difficulty_note_i18n": {
-      "en": "Editorial estimate while studying, based on the introductory scope and foundational offensive and defensive security knowledge. This rating may be revised after the exam.",
-      "pt": "Estimativa editorial durante os estudos, considerando o caráter introdutório e a base de conhecimentos de segurança ofensiva e defensiva. A avaliação poderá ser revista após o exame.",
-      "es": "Estimación editorial durante los estudios, que considera el carácter introductorio y los conocimientos básicos de seguridad ofensiva y defensiva. La valoración podrá revisarse después del examen."
+      "en": "Provisional rating while studying. A foundational starting point combining offensive and defensive basics with practical assessment, alert analysis and professional reporting.",
+      "pt": "Avaliação provisória durante os estudos. Nível fundamental para iniciar na área, combinando bases ofensivas e defensivas com avaliação prática, análise de alertas e relatório profissional.",
+      "es": "Valoración provisional durante los estudios. Nivel fundamental para iniciarse en el área, combinando bases ofensivas y defensivas con evaluación práctica, análisis de alertas e informe profesional."
     }
   }
 ]

@@ -135,22 +135,22 @@
     },
     "difficulties": [
       "All levels",
-      "Low",
+      "Foundational",
       "Intermediate",
       "Upper-intermediate",
-      "High",
-      "Very high"
+      "Advanced",
+      "Highly advanced"
     ],
     "legend_kicker": "READING THE SCALE",
-    "legend_title": "Difficulty depends on your starting point.",
-    "legend_text": "These levels are editorial estimates for this portfolio, based on technical foundations, depth, and independence. They do not represent official provider classifications. Available stories describe my preparation experience.",
+    "legend_title": "How the difficulty levels compare.",
+    "legend_text": "Editorial ratings based on the audience recommended by providers, technical depth, practical assessment and reporting requirements. This is not an official ranking across providers. Certifications in progress have provisional ratings.",
     "legend_descriptions": [
       "",
-      "Building and consolidating the foundations.",
-      "Connecting concepts with practice.",
-      "Greater independence and depth.",
-      "In-depth analysis and multiple challenges.",
-      "A high degree of specialization and complexity."
+      "Entry-level knowledge, assessed through concepts, scenarios or practical tasks.",
+      "Applied knowledge across broader assessments or deeper testing within a specific area.",
+      "Greater independence and technical depth, integrating skills in complex practical assessments.",
+      "Advanced technical depth, complex scenarios and substantial independent problem-solving.",
+      "Extensive specialization, open-ended challenges and a high degree of complexity."
     ],
     "cert_contact_kicker": "BEYOND THE CREDENTIAL",
     "cert_contact_title": "Preparation, challenges, and lessons learned.",
@@ -335,22 +335,22 @@
     },
     "difficulties": [
       "Todos os níveis",
-      "Baixo",
-      "Intermediário",
-      "Intermediário-Alto",
-      "Alto",
-      "Muito alto"
+      "Fundamental",
+      "Intermediária",
+      "Intermediária-alta",
+      "Avançada",
+      "Muito avançada"
     ],
     "legend_kicker": "COMO LER A ESCALA",
-    "legend_title": "Dificuldade depende do ponto de partida.",
-    "legend_text": "Os níveis são estimativas editoriais deste portfólio, considerando base técnica, profundidade e autonomia. Não representam uma classificação oficial dos provedores. Minha experiência de preparação está nos relatos disponíveis.",
+    "legend_title": "Como comparar os níveis de dificuldade.",
+    "legend_text": "Avaliações editoriais baseadas no público recomendado pelos provedores, na profundidade técnica e nas exigências práticas e de relatório. Não é um ranking oficial entre provedores. As certificações em andamento têm avaliações provisórias.",
     "legend_descriptions": [
       "",
-      "Construção e consolidação da base.",
-      "Conexão entre conceitos e prática.",
-      "Mais autonomia e profundidade.",
-      "Análise aprofundada e múltiplos desafios.",
-      "Elevada especialização e complexidade."
+      "Conhecimentos de entrada, avaliados por conceitos, cenários ou tarefas práticas.",
+      "Conhecimento aplicado em avaliações mais amplas ou testes aprofundados em uma área.",
+      "Maior autonomia e profundidade técnica, integrando habilidades em avaliações práticas complexas.",
+      "Profundidade técnica avançada, cenários complexos e resolução independente de problemas.",
+      "Elevada especialização, desafios abertos e alto grau de complexidade."
     ],
     "cert_contact_kicker": "ALÉM DA CREDENCIAL",
     "cert_contact_title": "Preparação, desafios e aprendizados.",
@@ -535,22 +535,22 @@
     },
     "difficulties": [
       "Todos los niveles",
-      "Baja",
+      "Fundamental",
       "Intermedia",
       "Intermedia-alta",
-      "Alta",
-      "Muy alta"
+      "Avanzada",
+      "Muy avanzada"
     ],
     "legend_kicker": "CÓMO INTERPRETAR LA ESCALA",
-    "legend_title": "La dificultad depende del punto de partida.",
-    "legend_text": "Los niveles son estimaciones editoriales de este portafolio, basadas en los conocimientos técnicos previos, la profundidad y la autonomía. No representan una clasificación oficial de los proveedores. Las experiencias publicadas describen mi preparación.",
+    "legend_title": "Cómo comparar los niveles de dificultad.",
+    "legend_text": "Valoraciones editoriales basadas en el público recomendado por los proveedores, la profundidad técnica y las exigencias prácticas y de informes. No es una clasificación oficial entre proveedores. Las certificaciones en curso tienen valoraciones provisionales.",
     "legend_descriptions": [
       "",
-      "Construcción y consolidación de la base.",
-      "Conexión entre conceptos y práctica.",
-      "Mayor autonomía y profundidad.",
-      "Análisis en profundidad y múltiples retos.",
-      "Un alto grado de especialización y complejidad."
+      "Conocimientos iniciales, evaluados mediante conceptos, escenarios o tareas prácticas.",
+      "Conocimiento aplicado en evaluaciones más amplias o pruebas profundas en un área específica.",
+      "Mayor autonomía y profundidad técnica, integrando habilidades en evaluaciones prácticas complejas.",
+      "Profundidad técnica avanzada, escenarios complejos y resolución independiente de problemas.",
+      "Elevada especialización, retos abiertos y un alto grado de complejidad."
     ],
     "cert_contact_kicker": "MÁS ALLÁ DE LA CERTIFICACIÓN",
     "cert_contact_title": "Preparación, retos y aprendizajes.",
